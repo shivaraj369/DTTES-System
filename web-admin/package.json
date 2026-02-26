@@ -1,0 +1,49 @@
+{
+  "name": "dttes-admin-dashboard",
+  "version": "1.0.0",
+  "description": "Digital Transparent Traffic Enforcement System - Admin Dashboard",
+  "private": true,
+  "dependencies": {
+    "@ant-design/icons": "^5.2.6",
+    "ajv": "^8.18.0",
+    "antd": "^5.11.3",
+    "axios": "^1.6.5",
+    "moment": "^2.29.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "react-scripts": "5.0.1",
+    "recharts": "^2.10.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "sass": "^1.69.5",
+    "typescript": "^5.3.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "serve:prod": "npx serve -s build -l 3000",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

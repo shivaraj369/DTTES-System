@@ -1,0 +1,39 @@
+.dashboard-layout {
+  min-height: 100vh;
+  background-image: 
+    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><pattern id="dot-pattern" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1.5" fill="%230066ff" opacity="0.05"/></pattern></defs><rect width="1200" height="800" fill="%23f8fafc"/><rect width="1200" height="800" fill="url(%23dot-pattern)"/></svg>'),
+    linear-gradient(to bottom right, rgba(0,102,255,0.02), transparent);
+  background-attachment: fixed;
+  background-size: auto, cover;
+  position: relative;
+}
+
+.dashboard-card {
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.statistic-card {
+  background: white;
+  padding: 16px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  .ant-statistic-title {
+    font-size: 12px;
+    color: #666;
+  }
+
+  .ant-statistic-content {
+    font-size: 28px;
+    font-weight: bold;
+  }
+}
+
+.chart-container {
+  background: white;
+  padding: 16px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

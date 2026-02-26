@@ -1,0 +1,12 @@
+.suspicious-activities-wrapper {
+  background-attachment: fixed;
+  background-image: 
+    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><pattern id="alert-pattern" width="90" height="90" patternUnits="userSpaceOnUse"><rect width="90" height="90" fill="%23fef2f2"/><g opacity="0.5"><polygon points="45,20 65,65 25,65" fill="%23f87171"/><circle cx="45" cy="45" r="3" fill="%23f87171"/></g></pattern></defs><rect width="1200" height="800" fill="%23fef2f2"/><rect width="1200" height="800" fill="url(%23alert-pattern)"/></svg>'),
+    radial-gradient(circle at 20% 50%, rgba(248, 113, 113, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 80% 30%, rgba(239, 68, 68, 0.05) 0%, transparent 50%);
+  background-size: auto, cover, cover;
+  background-position: 0 0, 0 0, 0 0;
+  background-repeat: repeat, no-repeat, no-repeat;
+  min-height: 100vh;
+  padding: 24px;
+}

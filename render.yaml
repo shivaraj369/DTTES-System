@@ -1,0 +1,25 @@
+runtime: node18
+
+env:
+  - name: DB_HOST
+    value: ''  # Add your Supabase host
+  - name: DB_PORT
+    value: 5432
+  - name: DB_NAME
+    value: postgres
+  - name: DB_USER
+    value: postgres
+  - name: DB_PASSWORD
+    value: ''  # Add your Supabase password
+  - name: DB_SSL
+    value: 'true'
+  - name: JWT_SECRET
+    value: 'your-secret-key-change-in-production'
+  - name: NODE_ENV
+    value: production
+  - name: PORT
+    value: 5000
+
+buildCommand: npm install && npm run build
+startCommand: npm run start
+rootDir: backend

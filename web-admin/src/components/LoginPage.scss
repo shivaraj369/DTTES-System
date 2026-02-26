@@ -1,0 +1,150 @@
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-image: 
+    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M 80 0 L 0 0 0 80" fill="none" stroke="%23fff" stroke-width="0.3" opacity="0.1"/></pattern></defs><rect width="1200" height="800" fill="%23667eea"/><rect width="1200" height="800" fill="url(%23grid)"/></svg>'),
+    radial-gradient(circle at 20% 50%, rgba(102,126,234,0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(118, 75, 162,0.2) 0%, transparent 50%),
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(255,255,255,0.08)" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,128C1248,117,1344,107,1392,101.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+  background-size: auto, cover, cover, cover;
+  background-position: 0 0, 0 0, 0 0, 0 0;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(102,126,234,0.3) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: 5%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(245,91,113,0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 8s ease-in-out infinite reverse;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  .login-card {
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 20px 60px rgba(2,6,23,0.15);
+    border-radius: 20px !important;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 420px;
+    padding: 48px 40px !important;
+
+    .login-header {
+      text-align: center;
+      margin-bottom: 36px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--secondary);
+
+      h1 {
+        font-size: 44px;
+        margin: 0;
+        background: var(--gradient-2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 700;
+      }
+
+      p {
+        margin: 12px 0 4px 0;
+        color: var(--muted);
+        font-weight: 500;
+
+        &.subtitle {
+          font-size: 13px;
+          color: var(--secondary);
+          font-weight: 600;
+        }
+      }
+    }
+
+    .login-footer {
+      text-align: center;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 2px solid rgba(0, 102, 255, 0.1);
+
+      p {
+        margin: 0;
+        font-size: 12px;
+        color: var(--secondary);
+        font-weight: 500;
+      }
+    }
+  }
+
+  :global {
+    .ant-input,
+    .ant-input-password input {
+      border: 2px solid rgba(0, 102, 255, 0.2) !important;
+      border-radius: 10px !important;
+      font-size: 14px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        border-color: var(--secondary) !important;
+      }
+
+      &:focus,
+      &:focus-visible {
+        border-color: var(--primary) !important;
+        box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1) !important;
+      }
+    }
+
+    .ant-btn-primary {
+      background: var(--gradient-2);
+      border: none;
+      height: 44px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+
+      &:hover,
+      &:focus {
+        opacity: 0.9;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(245, 91, 113, 0.3);
+      }
+    }
+
+    .ant-form-item-label > label {
+      color: #1f2937;
+      font-weight: 600;
+      font-size: 14px;
+    }
+  }
+}

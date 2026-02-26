@@ -1,0 +1,19 @@
+.daily-metrics {
+    background-attachment: fixed;
+    background-image: 
+      url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><pattern id="metrics-grid" width="60" height="60" patternUnits="userSpaceOnUse"><circle cx="30" cy="30" r="2" fill="%233b82f6" opacity="0.08"/><line x1="30" y1="0" x2="30" y2="60" stroke="%23e0e7ff" stroke-width="0.5"/><line x1="0" y1="30" x2="60" y2="30" stroke="%23e0e7ff" stroke-width="0.5"/></pattern></defs><rect width="1200" height="800" fill="%23f0f4f8"/><rect width="1200" height="800" fill="url(%23metrics-grid)"/></svg>'),
+      linear-gradient(135deg, rgba(59, 130, 246, 0.03) 0%, rgba(99, 102, 241, 0.03) 100%);
+    background-size: auto, cover;
+    background-position: 0 0, 0 0;
+    background-repeat: repeat, no-repeat;
+    min-height: 100vh;
+    padding: 20px;
+
+    :global {
+        .recharts-wrapper {
+            background: #f9fafb;
+            border-radius: 8px;
+            padding: 16px;
+        }
+    }
+}
